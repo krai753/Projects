@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Explore Nepal</title>
+    <link rel="stylesheet" href="Style/home.css">
+     <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.js" integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+<script>
+    $(document).ready(function(){
+        $(window).scroll(function(){
+            if($(this).scrollTop()){
+                $('#backtop').fadeIn();
+            }else{
+                $('#backtop').fadeOut();
+            }
+        });
+        $("#backtop").click(function(){
+            $('html, body').animate({scrollTop:0
+            },100);
+        });
+    });
+</script>
+<!-- 「上に」 ここまで 1/2 -->   
+</head>
+<body>
+<!-- 「上に」 ここから 2/2 -->
+<div id="backtop">
+    <i class="fa fa-arrow-up" aria-hidden="true"></i>
+</div>
+<!-- 「上に」 ここまで 2/2 -->
+
+<!-- BACKGROUND VIDEO -->
+<video autoplay muted loop playsinline id="bgVideo">
+    <source src="video/widget.mp4" type="video/mp4">
+</video>
+
+<!-- HEADER -->
+<header>
+    <div class="header-left">
+        <a href="index.html"><img src="Images/Icon image/EXplorezzz.png" class="logo" alt="logo"></a>
+    </div>
+
+    <nav class="header-middle">
+        <a href="index.html"><img src="Images/Icon image/home icon.png" class="icon">Home</a>
+        <a href="place.html"><img src="Images/Icon image/Explore icon.png" class="icon">Place</a>
+        <a href="Food.html"><img src="Images/Icon image/food icon.png" class="icon">Food & Drink</a>
+        <a href="adventure.html"><img src="Images/Icon image/backpack icon.png" class="icon">Adventure</a>
+        <a href="travel.html"><img src="Images/Icon image/travel icon.png" class="icon">Travel</a>
+    </nav>
+
+    <div class="header-right">
+        <img src="Images/Icon image/language icon.png" class="icon">
+        <select class="language" onchange="location = this.value;">
+        <option value="">Language</option>
+        <option value="index.html">English</option>
+        <option value="index-jp.html">日本語</option>
+    </select>
+    </div>
+</header>
+
+<!-- HERO CONTENT ABOVE VIDEO -->
+<section class="hero-container">
+
+    <div class="hero-left">
+        <img id="heroImage" src="Images/Front page images/1.jpg">
+    </div>
+
+    <div class="hero-right">
+        <h1>Welcome to Nepal</h1>
+        <h2>Nepal</h2>
+        <p class="hero-text">
+        Nepal, a jewel of the Himalayas, is a land of stunning landscapes and rich culture. From snow-capped peaks and serene valleys to ancient temples and vibrant festivals, it blends adventure and tradition. Trek the world-famous trails, soar above Pokhara by paraglider, or explore lush forests and wildlife in Chitwan. With delicious local cuisine and warm, welcoming people, every visit promises unforgettable memories.
+        </p>
+        </div>
+</section>
+
+<script>
+const images = [
+    "Images/Front page images/1.jpg",
+    "Images/Front page images/2.jpg",
+    "Images/Front page images/3.jpg",
+    "Images/Front page images/4.jpg",
+    "Images/Front page images/5.jpg"
+];
+
+let i = 0;
+const heroImg = document.getElementById("heroImage");
+
+setInterval(() => {
+    i = (i + 1) % images.length;
+    heroImg.src = images[i];
+}, 3000);
+</script>
+<!-- Footer part -->
+<div id="footer">
+    <p style="text-align: center;">&copy;Copyright KIRAN RAI. All rights reserved.</p>
+</div>
+</body>
+</html>

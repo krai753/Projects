@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>PLACE</title>
+    <!-- LINK TO EXTERNAL CSS -->
+    <link rel="stylesheet" href="Style/style.css">
+    <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.js" integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+<script>
+    $(document).ready(function(){
+        $(window).scroll(function(){
+            if($(this).scrollTop()){
+                $('#backtop').fadeIn();
+            }else{
+                $('#backtop').fadeOut();
+            }
+        });
+        $("#backtop").click(function(){
+            $('html, body').animate({scrollTop:0
+            },100);
+        });
+    });
+</script>
+<!-- 「上に」 ここまで 1/2 -->
+</head>
+<body>
+<!-- 「上に」 ここから 2/2 -->
+<div id="backtop">
+    <i class="fa fa-arrow-up" aria-hidden="true"></i>
+</div>
+<!-- 「上に」 ここまで 2/2 -->
+
+<!-- HEADER -->
+<header>
+    <div class="header-left">
+        <a href="index.html"><img src="Images/Icon image/EXplorezzz.png" class="logo" alt="logo"></a>
+    </div>
+
+    <nav class="header-middle">
+        <a href="index.html"><img src="Images/Icon image/home icon.png" alt="home" class="icon">Home</a>
+        <a href="place.html"><img src="Images/Icon image/Explore icon.png" alt="Place" class="icon">Place</a>
+        <a href="Food.html"><img src="Images/Icon image/food icon.png" alt="Food" class="icon">Food & Drink</a>
+        <a href="adventure.html"><img src="Images/Icon image/backpack icon.png" alt="Adventure" class="icon">Adventure</a>
+        <a href="travel.html"><img src="Images/Icon image/travel icon.png" alt="Travel" class="icon">Travel</a>
+    </nav>
+
+     <div class="header-right">
+        <img src="Images/Icon image/language icon.png" alt="language" class="icon">
+        <select class="language" onchange="location = this.value;">
+        <option value="">Language</option>
+        <option value="place.html">English</option>
+        <option value="place-jp.html">日本語</option>
+        </select>
+    </div>
+</header>
+ <!-- 🔹 Background Video (put at top of body) -->
+    <video autoplay muted loop playsinline id="bgVideo">
+        <source src="video/widget.mp4" type="video/mp4">
+    </video>
+
+<HR>
+<h1 style="text-align: center;">Explore Nepal</h1>
+<hR>
+
+<!-- MAIN CONTENT -->
+<div class="content-wrapper">
+
+    <!-- LEFT MENU -->
+      <!-- Topic Card 1 -->
+    <div id="menu_left">
+         <div class="menu-card">
+            <a href="place/everest.html" target="subframe">
+                <img src="Images/Places to visit/Everest/everest2.jpg" class="topic-icon" alt="Everest">
+                <div class="menu-info">
+                    <h3 style="color: #0D3B66;">Mount Everest</h3>
+                </div>
+            </a>
+        </div>
+
+        <!-- Topic Card 2 -->
+        <div class="menu-card">
+            <a href="place/Kathmandu.html" target="subframe">
+                <img src="Images/Places to visit/Kathmandu/kathmadnu valley front.jpg" class="topic-icon" alt="Kathmandu">
+                <div class="menu-info">
+                    <h3 style="color: #0D3B66;">Kathmandu Valley</h3>
+                </div>
+            </a>
+        </div>
+        <!-- Topic Card 3 -->
+                <div class="menu-card">
+            <a href="place/Pokhara.html" target="subframe">
+                <img src="Images/Places to visit/Pokhara/pokhara-valley-front.jpg" class="topic-icon" alt="Pokhara">
+                <div class="menu-info">
+                    <h3 style="color: #0D3B66;">Pokhara</h3>
+                </div>
+            </a>
+        </div>
+                <!-- Topic Card 4 -->
+        <div class="menu-card">
+            <a href="place/lumbini.html" target="subframe">
+                <img src="Images/Places to visit/Lumbini/Lumbini 2.jpg" class="topic-icon" alt="Lumbini">
+                <div class="menu-info">
+                    <h3 style="color: #0D3B66;">Lumbini</h3>
+                </div>
+            </a>
+        </div>
+                <!-- Topic Card 5 -->
+        <div class="menu-card">
+            <a href="place/chitwan.html" target="subframe">
+                <img src="Images/Places to visit/Chitwan/safari.jpg" class="topic-icon" alt="Chitwan">
+                <div class="menu-info">
+                    <h3 style="color: #0D3B66;">Chitwan</h3>
+                </div>
+            </a>
+        </div>
+                <!-- Topic Card 6 -->
+        <div class="menu-card">
+            <a href="place/illam.html" target="subframe">
+                <img src="Images/Places to visit/illam/Illam tea.jpg" class="topic-icon" alt="Illam">
+                <div class="menu-info">
+                    <h3 style="color: #0D3B66;">Illam</h3>
+                </div>
+            </a>
+        </div>
+                <!-- Topic Card 7 -->
+        <div class="menu-card">
+            <a href="place/manag.html" target="subframe">
+                <img src="Images/Places to visit/Manang/manang.jpg" class="topic-icon" alt="Manang">
+                <div class="menu-info">
+                    <h3 style="color: #0D3B66;">Manang</h3>
+                </div>
+            </a>
+        </div>
+                <!-- Topic Card 8 -->
+        <div class="menu-card">
+            <a href="place/mustang.html" target="subframe">
+                <img src="Images/Places to visit/Mustang/MUSTANG.jpg" class="topic-icon" alt="Mustang">
+                <div class="menu-info">
+                    <h3 style="color:#0D3B66;">Mustang</h3>
+                </div>
+            </a>
+        </div>
+                <!-- Topic Card 9 -->
+        <div class="menu-card">
+            <a href="place/rara.html" target="subframe">
+                <img src="Images/Places to visit/RARA/rara-treck.jpg" class="topic-icon" alt="Rara">
+                <div class="menu-info">
+                    <h3 style="color:#0D3B66;">Rara</h3>
+                </div>
+            </a>
+        </div>
+
+    </div>
+    <!-- RIGHT IFRAME -->
+    <div id="menu_right">
+        <iframe id="frame" src="place/everest.html" name="subframe" scrolling="auto"></iframe>
+    </div>
+
+</div>
+<hr>
+<!-- Footer part -->
+<div id="footer">
+    <p style="text-align: center;">&copy;Copyright KIRAN RAI. All rights reserved.</p>
+</div>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>グルメ</title>
+    <!-- LINK TO EXTERNAL CSS -->
+    <link rel="stylesheet" href="Style/style.css">
+    <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.js" integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+<script>
+    $(document).ready(function(){
+        $(window).scroll(function(){
+            if($(this).scrollTop()){
+                $('#backtop').fadeIn();
+            }else{
+                $('#backtop').fadeOut();
+            }
+        });
+        $("#backtop").click(function(){
+            $('html, body').animate({scrollTop:0
+            },100);
+        });
+    });
+</script>
+<!-- 「上に」 ここまで 1/2 -->
+</head>
+<body>
+    <!-- 「上に」 ここから 2/2 -->
+<div id="backtop">
+    <i class="fa fa-arrow-up" aria-hidden="true"></i>
+</div>
+<!-- 「上に」 ここまで 2/2 -->
+
+<!-- HEADER -->
+<header>
+    <div class="header-left">
+       <a href="index-jp.html"><img src="Images/Icon image/EXplorezzz.png" class="logo" alt="logo"></a>
+    </div>
+
+    <nav class="header-middle">
+        <a href="index-jp.html"><img src="Images/Icon image/home icon.png" class="icon">ホーム</a>
+        <a href="place-jp.html"><img src="Images/Icon image/Explore icon.png" class="icon">観光スポット</a>
+        <a href="Food-jp.html"><img src="Images/Icon image/food icon.png" class="icon">グルメ</a>
+        <a href="adventure-jp.html"><img src="Images/Icon image/backpack icon.png" class="icon">アドベンチャー</a>
+        <a href="travel.html"><img src="Images/Icon image/travel icon.png" class="icon">旅行</a>    
+    </nav>
+
+     <div class="header-right">
+        <img src="Images/Icon image/language icon.png" alt="language" class="icon">
+        <select class="language" onchange="location = this.value;">
+        <option value="">言語選択</option>
+        <option value="food.html">English</option>
+        <option value="food-jp.html">日本語</option>
+        </select>
+    </div>
+</header>
+ <!-- 🔹 Background Video (put at top of body) -->
+    <video autoplay muted loop playsinline id="bgVideo">
+        <source src="video/widget.mp4" type="video/mp4">
+    </video>
+
+<HR>
+<h1 style="text-align: center;">ネパールをグルメ</h1>
+<hR>
+
+<!-- MAIN CONTENT -->
+<div class="content-wrapper">
+
+    <!-- LEFT MENU -->
+    <div id="menu_left">
+
+        <!-- Topic Card 1 -->
+        <div class="menu-card">
+            <a href="food/daalbhaat-jp.html" target="subframe">
+                <img src="Images/food/daal-bhat-front.jpg" class="topic-icon" alt="Daal Bhaat">
+                <div class="menu-info">
+                    <h3 style="color:#0D3B66;">ダル・バート</h3>
+                </div>
+            </a>
+        </div>
+        <div class="menu-card">
+            <a href="food/momo-jp.html" target="subframe">
+                <img src="Images/food/momo front.jpg" class="topic-icon" alt="momo">
+                <div class="menu-info">
+                    <h3 style="color: #0D3B66;">モモ</h3>
+                </div>
+            </a>
+        </div>
+                <!-- Topic Card 3 -->
+        <div class="menu-card">
+            <a href="food/gundruk-jp.html" target="subframe">
+                <img src="Images/food/gundruk-front.jpg" class="topic-icon" alt="Gundruk">
+                <div class="menu-info">
+                    <h3 style="color: #0D3B66;">グンドゥルック</h3>
+                </div>
+            </a>
+        </div>
+                <!-- Topic Card 4 -->
+        <div class="menu-card">
+            <a href="food/selroti-jp.html" target="subframe">
+                <img src="Images/food/selroti front.png" class="topic-icon" alt="Sel roti">
+                <div class="menu-info">
+                    <h3 style="color:#0D3B66;">セル・ロティ</h3>
+                </div>
+            </a>
+        </div>
+                <!-- Topic Card 5 -->
+        <div class="menu-card">
+            <a href="food/newarfood-jp.html" target="subframe">
+                <img src="Images/food/newar-front-2.png" class="topic-icon" alt="Newari khaja set">
+                <div class="menu-info">
+                    <h3 style="color: #0D3B66;">ネワール・カジャ・セット</h3>
+                </div>
+            </a>
+        </div>
+                <!-- Topic Card 6 -->
+        <div class="menu-card">
+            <a href="food/tongba-jp.html" target="subframe">
+                <img src="Images/food/tongba.jpg" class="topic-icon" alt="Liquor">
+                <div class="menu-info">
+                    <h3 style="color:#0D3B66;">トンバ</h3>
+                </div>
+            </a>
+        </div>
+    </div>
+    <!-- RIGHT IFRAME -->
+    <div id="menu_right">
+        <iframe id="frame" src="food/daalbhaat-jp.html" name="subframe" scrolling="auto"></iframe>
+    </div>
+
+</div>
+<hr>
+<!-- Footer part -->
+<div id="footer">
+    <p style="text-align: center;">&copy;Copyright KIRAN RAI. All rights reserved.</p>
+</div>
+</body>
+</html>

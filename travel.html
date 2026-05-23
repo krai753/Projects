@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ways to travel</title>
+    <!-- LINK TO EXTERNAL CSS -->
+    <link rel="stylesheet" href="Style/style.css">
+    <script>
+        function openTab(url, tabName) {
+            window.open(url, tabName);
+        }
+    </script>    
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="header-left">
+        <a href="index.html"><img src="Images/Icon image/EXplorezzz.png" class="logo" alt="logo"></a>
+    </div>
+
+    <nav class="header-middle">
+        <a href="index.html"><img src="Images/Icon image/home icon.png" alt="home" class="icon">Home</a>
+        <a href="place.html"><img src="Images/Icon image/Explore icon.png" alt="Place" class="icon">Place</a>
+        <a href="Food.html"><img src="Images/Icon image/food icon.png" alt="Food" class="icon">Food & Drink</a>
+        <a href="adventure.html"><img src="Images/Icon image/backpack icon.png" alt="Adventure" class="icon">Adventure</a>
+        <a href="travel.html"><img src="Images/Icon image/travel icon.png" alt="Travel" class="icon">Travel</a>
+    </nav>
+
+    <div class="header-right">
+        <img src="Images/Icon image/language icon.png" alt="language" class="icon">
+        <select class="language" onchange="location = this.value;">
+        <option value="">Language</option>
+        <option value="travel.html">English</option>
+        <option value="travel-jp.html">日本語</option>
+        </select>
+    </div>
+</header>
+ <!-- 🔹 Background Video (put at top of body) -->
+    <video autoplay muted loop playsinline id="bgVideo">
+        <source src="video/widget.mp4" type="video/mp4">
+    </video>
+<HR>
+<h1 style="text-align: center;">Explore Nepal</h1>
+<hR>
+    <!-- 🔹 Your actual website content -->
+    <div class="bgcontent">
+        <h1 style="color: #e3b04b;">Welcome to Nepal</h1>
+        <p style="color: #0D3B66;">Discover the beauty of the Himalayas.</p>
+    </div>
+<div class="four-box-wrapper">
+
+    <div class="four-box-grid">
+
+        <div class="box">
+            <a href="https://www.momondo.com/hotels/nepal" target="hoteltab" ><img src="Images/Widget/b130716001-banner-size.jpg" alt="HOTELS">
+            <p>HOTELS</p></a>
+        </div>
+
+        <div class="box">
+            <a href="https://maps.app.goo.gl/NhTX5XEh5uejeHec8" target="mapstab" ><img src="Images/Widget/map nepal.gif" alt="Map">
+            <p>MAP</p></a>
+        </div>
+
+        <div class="box">
+            <a href="https://www.immigration.gov.np/en/page/tourist-visa?" target="visatab"><img src="Images/Widget/visa.jpg" alt="Visa">
+            <p>VISA INFO</p></a>
+        </div>
+
+        <div class="box">
+            <a href="https://www.skyscanner.jp/?previousCultureSource=COOKIE&redirectedFrom=www.skyscanner.net" target="flighttab" ><img src="Images/Widget/flight.jpg" alt="Transport">
+            <p>TRANSPORT</p></a>
+        </div>
+    </div>
+</div>
+<!-- Footer part -->
+<div id="footer">
+    <p style="text-align: center; color: white;">&copy;Copyright KIRAN RAI. All rights reserved.</p>
+</div>
+</body>
+</html>
+
+

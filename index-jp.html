@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ホーム</title>
+    <link rel="stylesheet" href="Style/home.css">
+    <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.js" integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+<script>
+    $(document).ready(function(){
+        $(window).scroll(function(){
+            if($(this).scrollTop()){
+                $('#backtop').fadeIn();
+            }else{
+                $('#backtop').fadeOut();
+            }
+        });
+        $("#backtop").click(function(){
+            $('html, body').animate({scrollTop:0
+            },100);
+        });
+    });
+</script>
+<!-- 「上に」 ここまで 1/2 -->
+
+</head>
+<body>
+    <!-- 「上に」 ここから 2/2 -->
+<div id="backtop">
+    <i class="fa fa-arrow-up" aria-hidden="true"></i>
+</div>
+<!-- 「上に」 ここまで 2/2 -->
+
+<!-- BACKGROUND VIDEO -->
+<video autoplay muted loop playsinline id="bgVideo">
+    <source src="video/widget.mp4" type="video/mp4">
+</video>
+
+<!-- HEADER -->
+<header>
+    <div class="header-left">
+        <a href="index-jp.html"><img src="Images/Icon image/EXplorezzz.png" class="logo" alt="logo"></a>
+    </div>
+
+    <nav class="header-middle">
+        <a href="index-jp.html"><img src="Images/Icon image/home icon.png" class="icon">ホーム</a>
+        <a href="place-jp.html"><img src="Images/Icon image/Explore icon.png" class="icon">観光スポット</a>
+        <a href="Food-jp.html"><img src="Images/Icon image/food icon.png" class="icon">グルメ</a>
+        <a href="adventure-jp.html"><img src="Images/Icon image/backpack icon.png" class="icon">アドベンチャー</a>
+        <a href="travel-jp.html"><img src="Images/Icon image/travel icon.png" class="icon">旅行</a>
+    </nav>
+
+    <div class="header-right">
+        <img src="Images/Icon image/language icon.png" class="icon">
+        <select class="language" onchange="location = this.value;">
+        <option value="">言語選択</option>
+        <option value="index.html">English</option>
+        <option value="index-jp.html">日本語</option>
+    </select>
+    </div>
+</header>
+
+<!-- HERO CONTENT ABOVE VIDEO -->
+<section class="hero-container">
+
+    <div class="hero-left">
+        <img id="heroImage" src="Images/Front page images/1.jpg">
+    </div>
+
+    <div class="hero-right">
+        <h1>ネパールへようこそ</h1>
+        <h2> ネパール</h2>
+        <p class="hero-text">
+        ネパールは、ヒマラヤ山脈に抱かれた、美しい自然と豊かな文化を持つ国です。
+        雪におおわれた山々や静かな谷、古い寺院や色あざやかな祭りなど、冒険と伝統が調和しています。
+        世界的に有名なトレッキングコースを歩いたり、ポカラでパラグライダーを楽しんだり、チトワンで大自然と野生動物を体験できます。
+        おいしいネパール料理と心あたたかい人々が、忘れられない旅を約束します。
+        </p>
+        </div>
+</section>
+
+<script>
+const images = [
+    "Images/Front page images/1.jpg",
+    "Images/Front page images/2.jpg",
+    "Images/Front page images/3.jpg",
+    "Images/Front page images/4.jpg",
+    "Images/Front page images/5.jpg"
+];
+
+let i = 0;
+const heroImg = document.getElementById("heroImage");
+
+setInterval(() => {
+    i = (i + 1) % images.length;
+    heroImg.src = images[i];
+}, 3000);
+</script>
+<!-- Footer part -->
+<div id="footer">
+    <p style="text-align: center;">&copy;Copyright KIRAN RAI. All rights reserved.</p>
+</div>
+
+</body>
+</html>

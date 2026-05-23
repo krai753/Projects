@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>アドベンチャー</title>
+    <!-- LINK TO EXTERNAL CSS -->
+    <link rel="stylesheet" href="Style/style.css">
+    <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.js" integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+<script>
+    $(document).ready(function(){
+        $(window).scroll(function(){
+            if($(this).scrollTop()){
+                $('#backtop').fadeIn();
+            }else{
+                $('#backtop').fadeOut();
+            }
+        });
+        $("#backtop").click(function(){
+            $('html, body').animate({scrollTop:0
+            },100);
+        });
+    });
+</script>
+<!-- 「上に」 ここまで 1/2 -->
+</head>
+<body>
+<!-- 「上に」 ここから 2/2 -->
+<div id="backtop">
+    <i class="fa fa-arrow-up" aria-hidden="true"></i>
+</div>
+<!-- 「上に」 ここまで 2/2 -->
+
+
+<!-- HEADER -->
+<header>
+    <div class="header-left">
+        <a href="index-jp.html"><img src="Images/Icon image/EXplorezzz.png" class="logo" alt="logo"></a>
+    </div>
+
+    <nav class="header-middle">
+        <a href="index-jp.html"><img src="Images/Icon image/home icon.png" class="icon">ホーム</a>
+        <a href="place-jp.html"><img src="Images/Icon image/Explore icon.png" class="icon">観光スポット</a>
+        <a href="Food-jp.html"><img src="Images/Icon image/food icon.png" class="icon">グルメ</a>
+        <a href="adventure-jp.html"><img src="Images/Icon image/backpack icon.png" class="icon">アドベンチャー</a>
+        <a href="travel-jp.html"><img src="Images/Icon image/travel icon.png" class="icon">旅行</a>    
+    </nav>
+
+     <div class="header-right">
+        <img src="Images/Icon image/language icon.png" alt="language" class="icon">
+        <select class="language" onchange="location = this.value;">
+        <option value="">言語選択</option>
+        <option value="adventure.html">English</option>
+        <option value="adventure-jp.html">日本語</option>
+        </select>
+    </div>
+</header>
+ <!-- 🔹 Background Video (put at top of body) -->
+    <video autoplay muted loop playsinline id="bgVideo">
+        <source src="video/widget.mp4" type="video/mp4">
+    </video>
+
+<HR>
+<h1 style="text-align: center;">ネパールをアドベンチャー</h1>
+<hR>
+
+<!-- MAIN CONTENT -->
+<div class="content-wrapper">
+
+    <!-- LEFT MENU -->
+    <div id="menu_left">
+
+        <!-- Topic Card 1 -->
+        <div class="menu-card">
+            <a href="adventure/sky-diving-jp.html" target="subframe">
+                <img src="Images/adventure/Sky diving/sky diving.jpg" class="topic-icon" alt="Sky Diving">
+                <div class="menu-info">
+                    <h3 style="color:#0D3B66;">スカイダイビング</h3>
+                </div>
+            </a>
+        </div>
+         <div class="menu-card">
+            <a href="adventure/bungee-jumping-jp.html" target="subframe">
+                <img src="Images/adventure/bungee/bunjee-social.jpg" class="topic-icon" alt="Bungee Jumping">
+                <div class="menu-info">
+                    <h3 style="color:#0D3B66;">バンジージャンプ</h3>
+                </div>
+            </a>
+        </div>
+                <!-- Topic Card 3 -->
+        <div class="menu-card">
+            <a href="adventure/rafting-jp.html" target="subframe">
+                <img src="Images/adventure/rafting/rafting 2.webp" class="topic-icon" alt="Rafting">
+                <div class="menu-info">
+                    <h3 style="color: #0D3B66;">ラフティング</h3>
+                </div>
+            </a>
+        </div>
+                <!-- Topic Card 4 -->
+        <div class="menu-card">
+            <a href="adventure/paragliding-jp.html" target="subframe">
+                <img src="Images/adventure/paragliding/Paragliding-in-Pokhara-1-1.jpg" class="topic-icon" alt="Paragliding">
+                <div class="menu-info">
+                    <h3 style="color:#0D3B66;">パラグライディング</h3>
+                </div>
+            </a>
+        </div>
+                <!-- Topic Card 5 -->
+        <div class="menu-card">
+            <a href="adventure/cave-exploration-jp.html" target="subframe">
+                <img src="Images/adventure/cave explore/cave.jpg" class="topic-icon" alt="Cave exploration">
+                <div class="menu-info">
+                    <h3 style="color:#0D3B66;">ケーブ・エクスプロレーション</h3>
+                </div>
+            </a>
+        </div>
+                <!-- Topic Card 6 -->
+        <div class="menu-card">
+            <a href="adventure/trek-jp.html" target="subframe">
+                <img src="Images/adventure/trek/trek-front.webp" class="topic-icon" alt="Trekking">
+                <div class="menu-info">
+                    <h3 style="color:#0D3B66;">トレッキング</h3>
+                </div>
+            </a>
+        </div>
+    </div>
+    <!-- RIGHT IFRAME -->
+    <div id="menu_right">
+        <iframe id="frame" src="adventure/sky-diving-jp.html" name="subframe" scrolling="auto"></iframe>
+    </div>
+
+</div>
+
+<hr>
+<!-- Footer part -->
+<div id="footer">
+    <p style="text-align: center;">&copy;Copyright KIRAN RAI. All rights reserved.</p>
+</div>
+</body>
+</html>
